@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-08T13:49:43Z",
+  "last_updated": "2026-12-09T15:45:36Z",
   "briquettes": [
+    {
+      "title": "Lapuočių briketai",
+      "price": "€370.00",
+      "weight": "960 kg",
+      "package": "Paletė",
+      "url": "https://esaurida.lt/produktas/lapuociu-pjuvenu-briketai-1ipak-10kg-96vnt/"
+    },
     {
       "title": "Durpių briketai didmaišiuose",
       "price": "€390.00",
@@ -16,13 +23,6 @@
       "url": "https://esaurida.lt/produktas/spygliuociu-briketai/"
     },
     {
-      "title": "Beržo briketai",
-      "price": "€410.00",
-      "weight": "960 kg",
-      "package": "Paletė",
-      "url": "https://esaurida.lt/produktas/berzo-briketai/"
-    },
-    {
       "title": "Beržo briketai Kauno miestas ir rajonas",
       "price": "€410.00",
       "weight": "960 kg",
@@ -30,11 +30,11 @@
       "url": "https://esaurida.lt/produktas/berzo-briketai-kauno-miestas-ir-rajonas/"
     },
     {
-      "title": "Lapuočių briketai",
+      "title": "Beržo briketai",
       "price": "€410.00",
       "weight": "960 kg",
       "package": "Paletė",
-      "url": "https://esaurida.lt/produktas/lapuociu-pjuvenu-briketai-1ipak-10kg-96vnt/"
+      "url": "https://esaurida.lt/produktas/berzo-briketai/"
     },
     {
       "title": "Kietmedžio briketai",
