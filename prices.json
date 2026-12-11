@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T17:30:08Z",
+  "last_updated": "2026-12-11T18:53:15Z",
   "briquettes": [
     {
       "title": "Lapuočių briketai",
@@ -23,18 +23,18 @@
       "url": "https://esaurida.lt/produktas/spygliuociu-briketai/"
     },
     {
-      "title": "Beržo briketai Kauno miestas ir rajonas",
-      "price": "€410.00",
-      "weight": "960 kg",
-      "package": "Paletė",
-      "url": "https://esaurida.lt/produktas/berzo-briketai-kauno-miestas-ir-rajonas/"
-    },
-    {
       "title": "Beržo briketai",
       "price": "€410.00",
       "weight": "960 kg",
       "package": "Paletė",
       "url": "https://esaurida.lt/produktas/berzo-briketai/"
+    },
+    {
+      "title": "Beržo briketai Kauno miestas ir rajonas",
+      "price": "€410.00",
+      "weight": "960 kg",
+      "package": "Paletė",
+      "url": "https://esaurida.lt/produktas/berzo-briketai-kauno-miestas-ir-rajonas/"
     },
     {
       "title": "Kietmedžio briketai",
@@ -53,18 +53,18 @@
   ],
   "pellets": [
     {
-      "title": "Medienos granulės maišeliuose 15kg Šiaulių miestas ir rajonas",
-      "price": "€410.00",
-      "weight": "1050 kg",
-      "package": "Maišeliai (15 kg) ant paletės",
-      "url": "https://esaurida.lt/produktas/medienos-granules-maiseliuose-15kg-siauliu-miestas-ir-rajonas/"
-    },
-    {
       "title": "Medienos granulės maišeliuose 15kg",
       "price": "€410.00",
       "weight": "1050 kg",
       "package": "Maišeliai (15 kg) ant paletės",
       "url": "https://esaurida.lt/produktas/medienos-granules-maiseliuose-15kg/"
+    },
+    {
+      "title": "Medienos granulės maišeliuose 15kg Šiaulių miestas ir rajonas",
+      "price": "€410.00",
+      "weight": "1050 kg",
+      "package": "Maišeliai (15 kg) ant paletės",
+      "url": "https://esaurida.lt/produktas/medienos-granules-maiseliuose-15kg-siauliu-miestas-ir-rajonas/"
     },
     {
       "title": "Granulės didmaišiuose",
